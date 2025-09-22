@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f0f2f5;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #198754;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul.menu li {
+  padding: 12px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.sidebar ul.menu li:hover,
+.sidebar ul.menu li.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#logoutBtn {
+  margin-top: auto;
+  padding: 10px;
+  border: none;
+  background: #fff;
+  color: #198754;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#logoutBtn:hover {
+  background: #e6e6e6;
+}
+
+/* Main Content */
+.mainContent {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+/* Badges Page */
+.badgesPage {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.badgesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.badge {
+  padding: 10px 15px;
+  border-radius: 6px;
+  background: #198754;
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+}
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    30%  { transform: translateY(-10px); }
+    50%  { transform: translateY(0); }
+    70%  { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
+}
+.badgesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.badgeWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.badge {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #198754;
+    margin-bottom: 5px;
+}
+
+.badgeWrapper p {
+    text-align: center;
+    font-weight: bold;
+}

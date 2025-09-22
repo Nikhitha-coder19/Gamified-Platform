@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badges - Sustainnovate</title>
+  <link rel="stylesheet" href="badges.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Sustainnovate</h2>
+      <ul class="menu">
+        <li data-page="lessons">Lessons</li>
+        <li data-page="quizzes">Quizzes</li>
+        <li data-page="leaderboard">Leaderboard</li>
+        <li data-page="profile">Profile</li>
+        <li class="active" data-page="badges">Badges</li>
+        <li data-page="cleanup">CleanUp</li>
+      </ul>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="mainContent">
+      <div class="topBar">
+        <h2>Your Badges</h2>
+      </div>
+
+      <div class="badgesPage">
+        <div class="badgesContainer" id="badgesContainer">
+          <!-- Badges will be dynamically added here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="badges.js"></script>
+</body>
+</html>

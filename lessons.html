@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainnovate - Lessons</title>
+    <link rel="stylesheet" href="lessons.css">
+    <script src="lessons.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar (same as home) -->
+    <div class="sidebar">
+        <h2>Sustainnovate</h2>
+        <ul class="menu">
+            <li data-page="lessons" class="active">Lessons</li>
+            <li data-page="quizzes">Quizzes</li>
+            <li data-page="leaderboard">Leaderboard</li>
+            <li data-page="profile">Profile</li>
+            <li data-page="badges">Badges</li>
+            <li data-page="cleanup">CleanUp</li>
+        </ul>
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="mainContent">
+        <div class="topBar">
+            <h2 id="welcomeMsg">Welcome, Student</h2>
+        </div>
+
+        <div class="lessonsPage">
+
+            <h3>Lessons</h3>
+
+            <!-- Modules -->
+            <div class="module">
+                <button class="moduleBtn">Module 1: Environment & Ecosystem</button>
+                <div class="subModules">
+                    <button class="subModuleBtn" data-video="10ex7Cy-8vI4ExTFF3aRsiulHtz9gCkZl">Topic 1: Introduction to Environment</button>
+                    <button class="subModuleBtn" data-video="1JHl-wqEpx1FGX9rTpDjivaoi227mjqC7">Topic 2: Sustainable Development</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <button class="moduleBtn">Module 2: Environmental Issues</button>
+                <div class="subModules">
+                    <button class="subModuleBtn" data-video="1gZ8Ls-wp2UEiNGLXcIS-R8-Bu-7-H6fo">Topic 1: Human Activities and Their Impacts</button>
+                    <button class="subModuleBtn" data-video="1sV36zcign0lIveVN0mkFKumxmWCwGPdR">Topic 2: Global Warming</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <button class="moduleBtn">Module 3: Waste Management</button>
+                <div class="subModules">''
+                    <button class="subModuleBtn" data-video="1How4GnZXdXP-BQLKicOwg6fycFNGJX1D">Topic 1: Solid Waste Management</button>
+                    <button class="subModuleBtn" data-video="1mTEAb7FH2aBZG8gRYMN1CLRLbfI3JCdr">Topic 2: E - Waste Management</button>
+                </div>
+            </div>
+
+            <!-- Video Player -->
+            <div class="videoPlayer">
+                <iframe id="lessonVideo" width="100%" height="360" 
+                    src="" 
+                    allow="autoplay" allowfullscreen 
+                    frameborder="0">
+                </iframe>
+            </div>
+
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

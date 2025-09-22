@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile - Sustainnovate</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Sustainnovate</h2>
+      <ul class="menu">
+        <li data-page="lessons">Lessons</li>
+        <li data-page="quizzes">Quizzes</li>
+        <li data-page="leaderboard">Leaderboard</li>
+        <li class="active" data-page="profile">Profile</li>
+        <li data-page="badges">Badges</li>
+        <li data-page="cleanup">CleanUp</li>
+      </ul>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="mainContent">
+      <div class="topBar">
+        <h2>Your Profile</h2>
+      </div>
+
+      <div class="profilePage">
+        <div class="profileCard">
+          <img src="https://via.placeholder.com/120" alt="Profile Pic" class="profilePic">
+          <h3 id="profileName">Student Name</h3>
+          <p id="profileEmail">student@email.com</p>
+          <button id="editProfileBtn">Edit Profile</button>
+        </div>
+
+        <div class="profileStats">
+          <h3>Stats</h3>
+          <ul>
+            <li>Lessons Completed: <span id="lessonsCompleted">0</span></li>
+            <li>Quizzes Taken: <span id="quizzesTaken">0</span></li>
+            <li>Best Score: <span id="bestScore">0</span>%</li>
+          </ul>
+        </div>
+
+        <div class="profileBadges">
+          <h3>Badges Earned</h3>
+          <div class="badgesContainer" id="badgesContainer">
+            <p>No badges yet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="profile.js"></script>
+</body>
+</html>

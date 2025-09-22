@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustainnovate - Quizzes</title>
+    <link rel="stylesheet" href="quizzes.css">
+    <script src="quizzes.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar (same as lessons) -->
+    <div class="sidebar">
+        <h2>Sustainnovate</h2>
+        <ul class="menu">
+            <li data-page="lessons">Lessons</li>
+            <li data-page="quizzes" class="active">Quizzes</li>
+            <li data-page="leaderboard">Leaderboard</li>
+            <li data-page="profile">Profile</li>
+            <li data-page="badges">Badges</li>
+            <li data-page="cleanup">CleanUp</li>
+        </ul>
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+    <!-- Main Content -->
+    <div class="mainContent">
+        <div class="topBar">
+            <h2 id="welcomeMsg">Welcome, Student</h2>
+        </div>
+
+        <div class="quizzesPage">
+
+            <h3>Quizzes</h3>
+
+            <!-- Modules -->
+            <div class="module">
+                <button class="moduleBtn">Module 1: Environment & Ecosystem</button>
+                <div class="subModules">
+                    <button class="subModuleBtn" data-topic="m1t1">Topic 1: Introduction to Environment</button>
+                    <button class="subModuleBtn" data-topic="m1t2">Topic 2: Sustainable Development</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <button class="moduleBtn">Module 2: Environmental Issues</button>
+                <div class="subModules">
+                    <button class="subModuleBtn" data-topic="m2t1">Topic 1: Human Activities and Their Impacts</button>
+                    <button class="subModuleBtn" data-topic="m2t2">Topic 2: Global Warming</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <button class="moduleBtn">Module 3: Waste Management</button>
+                <div class="subModules">
+                    <button class="subModuleBtn" data-topic="m3t1">Topic 1: Solid Waste Management</button>
+                    <button class="subModuleBtn" data-topic="m3t2">Topic 2: E-Waste Management</button>
+                </div>
+            </div>
+
+            <!-- Quiz Display -->
+            <div class="quizContainer" id="quizContainer">
+                <h3 id="quizTitle">Select a topic to start quiz</h3>
+                <div id="quizBox"></div>
+                <button id="nextBtn" style="display:none;">Next</button>
+                <div id="quizAnimation" style="text-align:center; margin:20px 0;"></div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

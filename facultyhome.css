@@ -1,0 +1,48 @@
+/* Faculty forms inside mainContent */
+.facultySection form, .facultySection input, .facultySection textarea, .facultySection select, .facultySection button {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.facultySection form {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+
+.facultySection input, 
+.facultySection textarea, 
+.facultySection select, 
+.facultySection button {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.facultySection button {
+    background: #198754;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Table for student progress */
+.facultySection table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.facultySection table, .facultySection th, .facultySection td {
+    border: 1px solid #ccc;
+}
+
+.facultySection th, .facultySection td {
+    padding: 8px;
+    text-align: center;
+}

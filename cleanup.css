@@ -1,0 +1,46 @@
+/* Specific styles for cleanup page */
+.cleanupSection {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    max-width: 500px;
+}
+
+.cleanupSection h3 {
+    margin-bottom: 15px;
+}
+
+.cleanupSection label {
+    display: block;
+    margin: 10px 0 5px 0;
+    font-weight: bold;
+}
+
+.cleanupSection input[type="file"],
+.cleanupSection input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+#submitCleanup {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #198754;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#submitCleanup:hover {
+    background: #157347;
+}
+
+#cleanupMsg {
+    margin-top: 15px;
+    font-weight: bold;
+}

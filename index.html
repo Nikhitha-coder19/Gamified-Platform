@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sustainnovate - Login / Signup</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Login Card -->
+    <div id="loginPage" class="page">
+        <div class="cardContainer">
+
+            <!-- Left Side Image -->
+            <img class="i" src="https://cdn.pixabay.com/photo/2025/06/09/11/10/ai-generated-9649730_1280.jpg" alt="Sustainnovate Image">
+
+            <!-- Right Side Form -->
+            <div class="loginCard">
+
+                <!-- Login Form -->
+                <h1>Sustainnovate</h1>
+
+                <!-- Username -->
+                <label for="username">Username</label>
+                <input id="username" type="text" placeholder="Enter Your Name">
+                <p id="usernameRequired" class="errorMsg"></p>
+
+                <!-- Password -->
+                <label for="password">Password</label>
+                <input id="password" type="password" placeholder="Enter Your Password">
+                <p id="passwordRequired" class="errorMsg"></p>
+
+                <!-- User Type -->
+                <div class="user-type">
+                    <button type="button" class="user-toggle active" data-type="student">Student</button>
+                    <button type="button" class="user-toggle" data-type="teacher">Teacher / NGO</button>
+                </div>
+                <input type="hidden" id="loginUserType" value="student">
+
+                <!-- Login Button -->
+                <button id="loginButton" class="b">Login</button>
+
+                <p style="margin-top:10px;">Don't have an account? <span id="signupLink" style="color:blue;cursor:pointer;">Signup</span></p>
+
+            </div>
+        </div>
+        <footer class="footer">
+            © 2025 Sustainnovate | Designed by N
+        </footer>
+    </div>
+
+    <!-- Signup Card -->
+    <div id="signupPage" class="page" style="display:none;">
+        <div class="cardContainer">
+
+            <!-- Left Side Image -->
+            <img class="i" src="https://cdn.pixabay.com/photo/2025/06/09/11/10/ai-generated-9649730_1280.jpg" alt="Sustainnovate Image">
+
+            <!-- Right Side Form -->
+            <div class="loginCard">
+
+                <h1>Signup</h1>
+
+                <label for="signupUsername">Username</label>
+                <input id="signupUsername" type="text" placeholder="Enter Username">
+
+                <label for="signupPassword">Password</label>
+                <input id="signupPassword" type="password" placeholder="Enter Password">
+
+                <label for="signupEmail">Email</label>
+                <input id="signupEmail" type="email" placeholder="Enter Email">
+
+                <!-- User Type -->
+                <div class="user-type">
+                    <button type="button" class="user-toggle active" data-type="student">Student</button>
+                    <button type="button" class="user-toggle" data-type="teacher">Teacher / NGO</button>
+                </div>
+                <input type="hidden" id="signupUserType" value="student">
+
+                <!-- Signup Button -->
+                <button id="signupButton" class="b">Signup</button>
+
+                <p style="margin-top:10px;">Already have an account? <span id="loginLink" style="color:blue;cursor:pointer;">Login</span></p>
+
+            </div>
+        </div>
+        <footer class="footer">
+            © 2025 Sustainnovate | Designed by N
+        </footer>
+    </div>
+
+</body>
+</html>
